@@ -1,6 +1,7 @@
 # ChainReaction with Minimax
 
-Live demo: https://chainreactionai.web.app/
+- **Live demo:** https://chainreactionai.web.app/
+- **Write-up:** https://keshav.codes/chainreaction/
 
 
 ## Contents

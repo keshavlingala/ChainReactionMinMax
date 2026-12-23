@@ -2,7 +2,6 @@ import {Component, OnInit} from '@angular/core';
 import {MatDialog} from "@angular/material/dialog";
 import {GameService} from "../game.service";
 import {PlayerType} from "../models/models";
-import {addWarning} from "@angular-devkit/build-angular/src/utils/webpack-diagnostics";
 
 
 @Component({
